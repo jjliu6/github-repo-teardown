@@ -344,11 +344,4 @@ Before delivering, verify:
 
 ## Credits
 
-Built by **Junjie Liu** at [Philosophie AI](https://philosophie.ai) — where AI proves its
-value through real, practical use.
-
-- GitHub: [github.com/jjliu6](https://github.com/jjliu6)
-- LinkedIn: [linkedin.com/in/junjieliu](https://linkedin.com/in/junjieliu)
-- Products: [philosophie.ai](https://philosophie.ai)
-
-If this skill helped you understand a project better, consider starring it on ClawHub.
+Built by [Junjie Liu](https://philosophie.ai/authors/junjie-liu) · [Twitter](https://x.com/jjl13579) · [LinkedIn](https://www.linkedin.com/in/junjieliu) · [GitHub](https://github.com/jjliu6) · [Philosophie AI](https://philosophie.ai/) · [More skills](https://clawhub.ai/jjliu6)
