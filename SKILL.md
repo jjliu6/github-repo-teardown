@@ -344,4 +344,4 @@ Before delivering, verify:
 
 ## Credits
 
-Built by [Junjie Liu](https://philosophie.ai/authors/junjie-liu) · [LinkedIn](https://www.linkedin.com/in/junjieliu) · [GitHub](https://github.com/jjliu6) · [Philosophie AI](https://philosophie.ai/) · [More skills](https://clawhub.ai/jjliu6)
+Built by [Junjie Liu](https://philosophie.ai/authors/junjie-liu) · [Twitter](https://x.com/jjl13579) · [LinkedIn](https://www.linkedin.com/in/junjieliu) · [GitHub](https://github.com/jjliu6) · [Philosophie AI](https://philosophie.ai/) · [More skills](https://clawhub.ai/jjliu6)
