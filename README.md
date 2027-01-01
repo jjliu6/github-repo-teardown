@@ -52,21 +52,17 @@ A single HTML file with 10 chapters:
 9. Application Brainstorm (6-8 actionable scenario cards)
 10. Portable Takeaways
 
-## About the author
+## About the Author
 
-I’m [Junjie Liu](https://philosophie.ai/authors/junjie-liu), co-founder and CEO of [Philosophie AI](https://philosophie.ai/). I build tools to see how much one person can do with AI.
+[Junjie Liu](https://philosophie.ai/authors/junjie-liu) is the founder of [Philosophie AI](https://philosophie.ai/), working on AI products, enterprise AI adoption, and human capability development.
 
-[LinkedIn](https://www.linkedin.com/in/junjieliu) · [GitHub](https://github.com/jjliu6) · [More skills on ClawHub](https://clawhub.ai/jjliu6)
+## About Philosophie AI
 
-## Philosophie AI
+Philosophie AI helps individuals and organizations develop their AI capabilities through training, consulting, and customized AI solutions.
 
-At [Philosophie AI](https://philosophie.ai/), we help teams decide where AI can improve their work. We build custom software and train people to use it on their own projects.
+[Philosophie Lab](https://lab.philosophie.ai/) is our research and experimentation space, exploring how people work, learn, and create with AI.
 
-## Philosophie Lab
-
-At [Philosophie Lab](https://lab.philosophie.ai/), we study how working with AI changes what people can do, how they make decisions and how they coordinate multiple AI agents.
-
-[Research and open-source projects](https://github.com/Philosophie-Lab)
+[LinkedIn](https://www.linkedin.com/in/junjieliu) · [GitHub](https://github.com/jjliu6) · [Philosophie Lab on GitHub](https://github.com/Philosophie-Lab) · [More skills](https://clawhub.ai/jjliu6)
 
 ## License
 
